@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Local research data and generated artifacts must not be committed.
+/Electricity Demand, Solar and Wind Generation Data/
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/synthetic/*
+!/data/synthetic/.gitkeep
+/data/external/*
+!/data/external/.gitkeep
+/experiments/results/*
+!/experiments/results/.gitkeep
+/mlruns/

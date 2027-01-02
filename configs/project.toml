@@ -1,0 +1,6 @@
+[project]
+random_seed = 42
+
+[paths]
+raw_data = "Electricity Demand, Solar and Wind Generation Data"
+processed_data = "data/processed"
